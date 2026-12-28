@@ -91,3 +91,11 @@ python Day_04/regen_soc_simulation.py
 **Sai Kiran J**  
 Electronics and Communication Engineering  
 Interests: Embedded Systems, Electric Vehicles, Battery Management Systems and Automotive Electronics.
+
+
+## Simulation visual
+
+The dashboard below summarizes the illustrative Day 5 integrated simulation output.
+
+![EVSimLab integrated EV dashboard](images/ev-dashboard.svg)
+
